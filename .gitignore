@@ -72,3 +72,6 @@ jobs_postgres_data/
 *.secret.yaml
 secrets/
 
+
+# Prisma 7 generated client
+backend/src/generated/

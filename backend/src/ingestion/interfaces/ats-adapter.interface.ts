@@ -1,4 +1,4 @@
-import { AtsProvider, ExperienceLevel, RoleCategory, WorkplaceType } from '@prisma/client';
+import { AtsProvider, ExperienceLevel, RoleCategory, WorkplaceType } from '../../generated/prisma/client';
 
 export interface NormalizedJob {
   externalJobId: string;

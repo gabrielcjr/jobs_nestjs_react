@@ -7,7 +7,7 @@ import {
   unescapeHtml,
   isItJob,
 } from './tech-classifier.util';
-import { RoleCategory, ExperienceLevel, WorkplaceType } from '@prisma/client';
+import { RoleCategory, ExperienceLevel, WorkplaceType } from '../../generated/prisma/client';
 
 describe('TechClassifier & Normalization Utilities', () => {
   describe('cleanCompanyName', () => {

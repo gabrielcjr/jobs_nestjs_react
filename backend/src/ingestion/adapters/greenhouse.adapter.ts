@@ -1,6 +1,6 @@
 import { Injectable, Logger } from '@nestjs/common';
 import axios from 'axios';
-import { AtsProvider } from '@prisma/client';
+import { AtsProvider } from '../../generated/prisma/client';
 import { AtsAdapter, NormalizedJob } from '../interfaces/ats-adapter.interface';
 import { extractTechTags, inferRoleCategory, inferSeniority, inferWorkplaceType, unescapeHtml, isItJob } from '../utils/tech-classifier.util';
 

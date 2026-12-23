@@ -2,7 +2,7 @@ import { Test, TestingModule } from '@nestjs/testing';
 import { JobsService } from './jobs.service';
 import { PrismaService } from '../prisma/prisma.service';
 import { RedisCacheService } from '../redis/redis-cache.service';
-import { RoleCategory, ExperienceLevel, WorkplaceType, AtsProvider } from '@prisma/client';
+import { RoleCategory, ExperienceLevel, WorkplaceType, AtsProvider } from '../generated/prisma/client';
 
 describe('JobsService (Integration)', () => {
   let service: JobsService;

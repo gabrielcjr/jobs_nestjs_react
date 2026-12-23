@@ -1,5 +1,5 @@
 import { Injectable, Logger, NotFoundException, Optional } from '@nestjs/common';
-import { Prisma, RoleCategory, ExperienceLevel, WorkplaceType, AtsProvider } from '@prisma/client';
+import { Prisma, RoleCategory, ExperienceLevel, WorkplaceType, AtsProvider } from '../generated/prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { RedisCacheService } from '../redis/redis-cache.service';
 import { GetJobsQueryDto, DatePostedWindow, JobSortBy, SortOrder } from './dto/get-jobs-query.dto';

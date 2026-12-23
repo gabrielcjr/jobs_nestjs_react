@@ -1,13 +1,14 @@
 services:
   # 1. PostgreSQL Database with GIN index support
   postgres:
-    image: postgres:17-alpine
+    image: postgres:18-alpine
     container_name: jobs_ats_postgres
     restart: unless-stopped
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgrespassword
       POSTGRES_DB: jobs_db
+      PGDATA: /var/lib/postgresql/data/pgdata
     ports:
       - "127.0.0.1:5435:5432"
     volumes:
@@ -20,9 +21,9 @@ services:
     networks:
       - jobs_network
 
-  # 2. Redis 7 In-Memory Cache & Distributed Rate Limiter
+  # 2. Redis 8 In-Memory Cache & Distributed Rate Limiter
   redis:
-    image: redis:7-alpine
+    image: redis:8-alpine
     container_name: jobs_ats_redis
     restart: unless-stopped
     command: ["redis-server", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru"]

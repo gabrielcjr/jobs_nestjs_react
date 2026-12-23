@@ -1,5 +1,5 @@
 import { IsEnum, IsNotEmpty, IsString, Matches } from 'class-validator';
-import { AtsProvider } from '@prisma/client';
+import { AtsProvider } from '../../generated/prisma/client';
 
 export class SyncCompanyDto {
   @IsString()

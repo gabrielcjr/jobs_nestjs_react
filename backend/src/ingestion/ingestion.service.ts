@@ -1,5 +1,5 @@
 import { Injectable, Logger, Optional } from '@nestjs/common';
-import { AtsProvider, Prisma } from '@prisma/client';
+import { AtsProvider, Prisma } from '../generated/prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { RedisCacheService } from '../redis/redis-cache.service';
 import { AtsAdapter } from './interfaces/ats-adapter.interface';

@@ -1,6 +1,6 @@
 import { IsBoolean, IsEnum, IsInt, IsNumber, IsOptional, IsString, Max, Min } from 'class-validator';
 import { Type, Transform } from 'class-transformer';
-import { AtsProvider, ExperienceLevel, RoleCategory, WorkplaceType } from '@prisma/client';
+import { AtsProvider, ExperienceLevel, RoleCategory, WorkplaceType } from '../../generated/prisma/client';
 
 export enum DatePostedWindow {
   PAST_24H = '24h',

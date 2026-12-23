@@ -5,7 +5,7 @@ import { GreenhouseAdapter } from './adapters/greenhouse.adapter';
 import { LeverAdapter } from './adapters/lever.adapter';
 import { AshbyAdapter } from './adapters/ashby.adapter';
 import { RedisCacheService } from '../redis/redis-cache.service';
-import { AtsProvider } from '@prisma/client';
+import { AtsProvider } from '../generated/prisma/client';
 
 describe('IngestionService (Stale Ingestion Safeguards)', () => {
   let service: IngestionService;

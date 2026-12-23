@@ -3,7 +3,7 @@ import axios from 'axios';
 import * as fs from 'fs';
 import * as path from 'path';
 import { Subject, Observable } from 'rxjs';
-import { AtsProvider } from '@prisma/client';
+import { AtsProvider } from '../../generated/prisma/client';
 import { cleanCompanyName, LEGAL_SUFFIXES_REGEX } from '../utils/tech-classifier.util';
 
 export interface DiscoveredAtsHit {

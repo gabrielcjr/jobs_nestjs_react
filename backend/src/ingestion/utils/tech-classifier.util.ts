@@ -1,4 +1,4 @@
-import { ExperienceLevel, RoleCategory, WorkplaceType } from '@prisma/client';
+import { ExperienceLevel, RoleCategory, WorkplaceType } from '../../generated/prisma/client';
 
 export const TECH_DICTIONARY: { name: string; pattern: RegExp }[] = [
   // Languages

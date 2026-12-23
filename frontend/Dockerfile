@@ -1,19 +1,19 @@
 # Build stage (compiled natively on host platform for 10x faster multi-arch builds)
-FROM --platform=$BUILDPLATFORM node:22-alpine AS builder
+FROM --platform=$BUILDPLATFORM node:26-alpine AS builder
 
 WORKDIR /app
 
 COPY package*.json ./
 RUN npm ci
 
-COPY tsconfig*.json vite.config.ts tailwind.config.js postcss.config.js index.html ./
+COPY tsconfig*.json vite.config.ts index.html ./
 COPY public ./public/
 COPY src ./src/
 
 RUN npm run build
 
 # Production web server stage
-FROM nginx:alpine AS runner
+FROM nginx:1.31-alpine AS runner
 
 COPY --from=builder /app/dist /usr/share/nginx/html
 COPY nginx.conf /etc/nginx/conf.d/default.conf

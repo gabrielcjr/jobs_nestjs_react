@@ -1,5 +1,5 @@
 import { AtsDiscoveryService } from './ats-discovery.service';
-import { AtsProvider } from '@prisma/client';
+import { AtsProvider } from '../../generated/prisma/client';
 
 describe('AtsDiscoveryService', () => {
   let service: AtsDiscoveryService;
