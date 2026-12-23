@@ -124,7 +124,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: gacarneirojrx/jobs-backend:17ee8c55782741143faf91d941141a9a90129ec4
+          image: gacarneirojrx/jobs-backend:dafce86a5d210a03035bf2d9e1b129b0d412ba8b
           imagePullPolicy: IfNotPresent
           envFrom:
             - secretRef:
@@ -187,7 +187,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: gacarneirojrx/jobs-frontend:17ee8c55782741143faf91d941141a9a90129ec4
+          image: gacarneirojrx/jobs-frontend:dafce86a5d210a03035bf2d9e1b129b0d412ba8b
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
