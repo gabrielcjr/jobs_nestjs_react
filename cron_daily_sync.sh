@@ -16,7 +16,7 @@ set -eo pipefail
 # ==============================================================================
 
 TIER="${1:-4}"
-CONCURRENCY="${2:-8}"
+CONCURRENCY="${2:-6}"
 # In Kubernetes (K3s), frontend NodePort proxies /api/ requests to backend:3001 on port 30082.
 # For local development or Docker Compose, direct backend is on port 3001.
 if [ -n "$DEVATS_BACKEND_URL" ]; then
